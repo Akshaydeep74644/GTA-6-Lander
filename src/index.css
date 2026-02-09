@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@font-face {
+  font-family: "pricedown";
+  src: url("assets/pricedown.otf");
+}
+
+html,
+body {
+  height: 100vh;
+  width: 100%;
+  font-family: "pricedown";
+}
